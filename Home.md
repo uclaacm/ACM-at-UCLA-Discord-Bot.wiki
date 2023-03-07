@@ -1,4 +1,6 @@
-The ACM-at-UCLA-Discord-Bot is the main Discord bot for the official ACM at UCLA Discord server. It provides slash commands for multiple purposes, including user verification and management, role assignment, and server statistics. 
+## Overview
+
+The ACM-at-UCLA-Discord-Bot is the main Discord bot for the official ACM at UCLA Discord server. It provides slash commands for multiple purposes, including user verification and management, role assignment, and server statistics.
 
 ## Repo organization
 
