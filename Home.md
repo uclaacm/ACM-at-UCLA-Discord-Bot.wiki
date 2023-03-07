@@ -42,3 +42,10 @@ Some important ones are:
 - Roles - completely using Discord API
 - User verification - completely using database
 - Personal and UCLA-specific info (e.g. pronouns, major,graduation year, transfer) - completely using database
+
+## Contribution guide
+
+### Setup
+
+1. Create a .env to store all your secret tokens and API keys (ask tech lead for API keys)
+
